@@ -34,6 +34,15 @@ https://pan.vma.cc/pan/down.php/350735607a786faaaa69aa5bbe3a3078.txt
 https://5266.kstore.space/xiangxichuanshuo.txt
 https://fastgit.cc/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/huyayqk.m3u
 https://fastgit.cc/https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/douyuyqk.m3u
+https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
+https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8
+https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all_status.m3u8
+https://raw.githubusercontent.com/wucaizhong2828/ceshi/main/tv.txt
+https://raw.githubusercontent.com/zuomy2021/tv/main/iptv.m3u
+https://raw.githubusercontent.com/alantang1977/iptv_api/main/output/live_ipv4.txt
+https://raw.githubusercontent.com/hll2022-tea/tv_yuan/main/tvbox_live_release
+https://raw.githubusercontent.com/alantang1977/iptv_api/main/output/live_ipv4.txt
+https://raw.githubusercontent.com/q1017673817/iptvz/62feb02f32ea7a3eb2939a24bb01cd4eebbe4ee3/txt/%E5%B9%BF%E4%B8%9C%E7%94%B5%E4%BF%A1.txt
 
 # https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg1.m3u
 
